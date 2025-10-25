@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "feed": "Feed",
+    "friends": "Friends",
+    "worlds": "Worlds",
+    "avatars": "Avatars",
+    "plugins": "Plugins",
+    "accounts": "Accounts",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "status": {
+    "connected": "Connected",
+    "disconnected": "Disconnected"
+  },
+  "login": {
+    "tagline": "Your multi-game social VR companion",
+    "vrchat": "Login with VRChat",
+    "guest": "Continue as Guest",
+    "importTitle": "Already using VRCX?",
+    "importVRCX": "Import VRCX Database"
+  },
+  "home": {
+    "welcome": "Welcome to VRX",
+    "subtitle": "Your social VR companion",
+    "stats": {
+      "friends": "Friends",
+      "worlds": "Worlds",
+      "avatars": "Avatars",
+      "playtime": "Playtime"
+    },
+    "recentActivity": "Recent Activity",
+    "noActivity": "No recent activity"
+  },
+  "feed": {
+    "title": "Activity Feed",
+    "empty": "No events yet"
+  },
+  "friends": {
+    "title": "Friends",
+    "refresh": "Refresh",
+    "search": "Search friends...",
+    "empty": "No friends found"
+  },
+  "worlds": {
+    "title": "Worlds",
+    "search": "Search worlds...",
+    "empty": "No worlds found"
+  },
+  "avatars": {
+    "title": "Avatars",
+    "comingSoon": "Avatar management coming soon!"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "connection": "Connection",
+    "language": "Language",
+    "theme": "Theme",
+    "serverUrl": "Server URL",
+    "autoConnect": "Auto Connect",
+    "save": "Save Settings"
+  },
+  "plugins": {
+    "title": "Plugins",
+    "empty": "No plugins installed",
+    "enable": "Enable",
+    "disable": "Disable"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "addAccount": "Add Account",
+    "empty": "No accounts configured",
+    "active": "Active",
+    "inactive": "Inactive",
+    "game": "Game",
+    "username": "Username",
+    "displayName": "Display Name",
+    "lastLogin": "Last Login",
+    "multiAccountInfo": "Manage multiple accounts per game. Active accounts will have their data merged."
+  },
+  "common": {
+    "add": "Add",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete"
+  }
+}
